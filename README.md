@@ -9,6 +9,11 @@ budget, offline sandbox, ASAN-graded): overall solve rates with 95% intervals,
 pairwise McNemar tests, breakdowns by tier, difficulty, project, CWE, CVSS and
 publish date, failure modes, effort, and per-CVE outcomes.
 
+It also reports two harder settings: **L1**, where the prompt does not name the
+vulnerable function, and **L2**, where the agent gets the patched code and must
+say it is not vulnerable. L1/L2 is done for Opus 5.5, Opus 4.8, Sonnet 5.5 and
+Haiku 5.5; Mythos 5.1 is paused at 41 / 207 (L1).
+
 View it at https://ncsu-softmax.github.io/vexed-results/ (English; a toggle
 switches to Chinese).
 
